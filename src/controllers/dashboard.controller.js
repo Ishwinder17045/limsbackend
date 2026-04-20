@@ -36,6 +36,7 @@ const getDashboardOverview = async (req, res) => {
     const dailyCollection = bills.reduce((sum, b) => {
       return sum + (b.total_amount || 0);
     }, 0);
+    
 
     //  Pending collection (optional)
     const pendingCollection = 0;
