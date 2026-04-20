@@ -7,7 +7,6 @@ const {
   getPendingLabs
 } = require("../controllers/dashboard.controller");
 
-
 router.get("/overview", getDashboardOverview);
 router.get("/recent-appointments", getRecentAppointments);
 router.get("/pending-labs", getPendingLabs);
